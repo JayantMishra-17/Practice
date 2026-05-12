@@ -1,0 +1,53 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #2c2a2a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  width: 350px;
+  height: 420px;
+  background: #000;
+  border-radius: 10px;
+  text-align: center;
+}
+input {
+  width: 96%;
+  height: 60px;
+  margin: 10px 0px;
+  background: #2c2a2a;
+  padding-right: 5px;
+  text-align: right;
+  outline: none;
+  /* border: none; */
+}
+input::placeholder {
+  font-size: 46px;
+  color: #fff;
+}
+button {
+  width: 80px;
+  height: 60px;
+  border-radius: 50px;
+  background: #424040;
+  font-size: 26px;
+  margin-bottom: 5px;
+  color: #fff;
+  /* border: none; */
+}
+#inputTask {
+  font-size: 46px;
+  color: #fff;
+}
+.operator {
+  color: orange;
+}
+.equalBtn {
+  color: orange;
+}
